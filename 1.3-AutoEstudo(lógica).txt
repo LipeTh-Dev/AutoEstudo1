@@ -1,0 +1,12 @@
+            //AutoEstudo3
+let num1 = Number(prompt("digite o primeiro número"));
+let num2 = Number(prompt("digite o segundo número"));
+let num3 = Number(prompt("digite o terceiro número"));
+
+if (num1 > num2 && num1 > num3){
+    console.log(`primeiro número é maior = ${num1}`);
+}   else if (num2 > num1 && num2 > num3){
+    console.log(`segundo número é maior = ${num2}`);
+}   else if (num3 > num1 && num3 > num2){
+    console.log(`terceiro número é maior = ${num3}`);
+}

@@ -1,0 +1,9 @@
+            //AutoEstudo5
+let numero = Number(prompt("digite um número"));
+
+
+while (numero >= 0){
+    console.log(`contagem regressiva ${numero} segundos`);
+    numero--;
+    
+}

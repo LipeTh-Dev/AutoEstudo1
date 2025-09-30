@@ -1,0 +1,9 @@
+            //AutoEstudo6
+let soma = 0;
+let numero;
+
+do {
+    numero = Number(prompt("digita para calcular e 0 para somar"));
+    soma += numero;
+}   while (numero != 0);
+console.log(`${soma}`);
