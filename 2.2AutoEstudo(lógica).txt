@@ -1,0 +1,19 @@
+            //AutoEstudo8
+let numeroSecreto = parseInt(Math.random() * 10 + 1);
+let chute = Number(prompt("Digite um número de 1 a 10"));
+console.log (numeroSecreto);
+ 
+while (chute != numeroSecreto){
+    let chute = Number(prompt("Digite um número de 1 a 10"));
+
+if (chute == numeroSecreto ){
+    console.log("Voce acertou!!")
+    break;
+    }
+
+        else if (chute < numeroSecreto){
+        console.log ("o número é maior");
+    }   else if (chute > numeroSecreto){
+        console.log (" o número é menor")
+    }
+}
